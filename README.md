@@ -98,8 +98,14 @@ TROPHIES!
 <!--<img src="https://github-profile-trophy.vercel.app/?username=Shreyansh4Ai&theme=onestar&no-frame=false&no-bg=true&margin-w=4" />-->
 <img src="https://github-trophies.vercel.app/?username=Shreyansh4Ai&theme=onestar&no-frame=true" width="800"/>
 
-# ✨ Badges
-[![An image of @shreyansh4ai's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/shreyansh4ai)](https://holopin.io/@shreyansh4ai)
+<h4>Research And DataScience</h4>
+<a href="https://orcid.org/0009-0008-3838-1829" target="_blank" rel="noreferrer">
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/orcid.svg" alt="ORCID" width="40" height="40"/>
+</a>
+<a href="https://www.kaggle.com/shreyanshgoswami014" target="_blank" rel="noreferrer">
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/kaggle.svg" alt="Kaggle" width="40" height="40"/>
+</a>
+
 
 
 <h3>📈 Activity Graph</h3>
