@@ -10,7 +10,7 @@
   👨🏼‍💻 Member of <strong>Programmers Paradise</strong> (Technical Society) and
   Founding Member of <strong>Nextronix Robotics Club</strong>.
 </p>
-<p>Currently a Intern At NIT RAIPUR under the Guidance of Dr.Sumit Roy and dr.Saurabh Gupta</p>
+<p>Currently an Intern @University of Salford (UK) </p>
 
 <h2>🛠️ My Armoury</h2>
 <h3 align="left">Languages and Tools:</h3>
