@@ -52,10 +52,11 @@
   <img src="https://upload.wikimedia.org/wikipedia/commons/3/32/OpenCV_Logo_with_text_svg_version.svg" title="OpenCV - Open Source Computer Vision Library" alt="OpenCV Logo" width="40" height="40"/>
 </a>
 <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-  <img src="https://www.mysql.com/common/logos/logo-mysql-170x115.png" title="MySQL - World's Most Popular Open-Source Database" alt="MySQL Logo" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40"/>
 </a>
+
 <a href="https://matplotlib.org/" target="_blank" rel="noreferrer">
-  <img src="https://matplotlib.org/_static/logo2_compressed.svg" title="Matplotlib - Data Visualization in Python" alt="Matplotlib Logo" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" width="40" height="40"/>
 </a>
 <a href="https://numpy.org/" target="_blank" rel="noreferrer">
   <img src="https://numpy.org/images/logo.svg" title="NumPy - Core Library for Scientific Computing" alt="NumPy Logo" width="40" height="40"/>
@@ -66,6 +67,15 @@
 <a href="https://www.w3schools.com/r/" target="_blank" rel="noreferrer">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/r/r-original.svg" alt="R" width="40" height="40"/>
 </a>
+<a href="https://pytorch.org/" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="40" height="40"/>
+</a>
+
+<a href="https://scikit-learn.org/" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" width="40" height="40"/>
+</a>
+
+
 
 <h3>🌐 Socials</h3>
 
