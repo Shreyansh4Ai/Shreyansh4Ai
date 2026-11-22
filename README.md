@@ -1,16 +1,12 @@
 <!-- <img src="banner_github.png" alt="GitHub Banner" width="100%" /> -->
 
-<h1>Hi 👋 I'm Shreyansh <br> A POLYMATH interested in Artificial Intelligence and Algorithms</h1>
+<h1>Hi 👋 I'm Shreyansh <br> A POLYMATH interested in Artificial Intelligence and Research</h1>
 
 <p>
-  👨🏼‍🎓 Currently pursuing <strong>Computer Science and Engineering</strong> with a specialization in
-  <strong>Artificial Intelligence</strong> at <strong>UTD-CSVTU, Bhilai</strong>. <br>
-  Passionate about <strong>Artificial Intelligence</strong>, <strong>Machine Learning</strong>, and
-  <strong>Competitive Coding</strong>. <br>
+  Passionate about <strong>Artificial Intelligence</strong>, <strong>Machine Learning</strong>, <strong>Deep Learning</strong>, <strong>Computer Vision</strong>, and <strong>Competitive Coding</strong>. <br>
   👨🏼‍💻 Member of <strong>Programmers Paradise</strong> (Technical Society) and
   Founding Member of <strong>Nextronix Robotics Club</strong>.
 </p>
-<p>Currently an Intern @University of Salford (UK) </p>
 
 <h2>🛠️ My Armoury</h2>
 <h3 align="left">Languages and Tools:</h3>
@@ -20,6 +16,12 @@
 </a>
 <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/>
+</a>
+<a href="https://www.python.org/" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
+</a>
+<a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" alt="Bash" width="40" height="40"/>
 </a>
 <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
   <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40"/>
@@ -32,9 +34,6 @@
 </a>
 <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer">
   <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="MATLAB" width="40" height="40"/>
-</a>
-<a href="https://www.python.org/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
 </a>
 <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" width="40" height="40"/>
@@ -54,7 +53,6 @@
 <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40"/>
 </a>
-
 <a href="https://matplotlib.org/" target="_blank" rel="noreferrer">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" width="40" height="40"/>
 </a>
@@ -70,12 +68,65 @@
 <a href="https://pytorch.org/" target="_blank" rel="noreferrer">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="40" height="40"/>
 </a>
-
+<a href="https://www.tensorflow.org/" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" width="40" height="40"/>
+</a>
+<a href="https://keras.io/" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/keras/keras-original.svg" alt="Keras" width="40" height="40"/>
+</a>
 <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" width="40" height="40"/>
 </a>
+<a href="https://www.postgresql.org/" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" height="40"/>
+</a>
+<a href="https://www.sqlite.org/" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="SQLite" width="40" height="40"/>
+</a>
+<a href="https://firebase.google.com/" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-plain.svg" alt="Firebase" width="40" height="40"/>
+</a>
+<a href="https://www.docker.com/" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" height="40"/>
+</a>
+<a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="40" height="40"/>
+</a>
+<a href="https://www.jetbrains.com/pycharm/" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pycharm/pycharm-original.svg" alt="PyCharm" width="40" height="40"/>
+</a>
+<a href="https://www.spyder-ide.org/" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spyder/spyder-original.svg" alt="Spyder" width="40" height="40"/>
+</a>
+<a href="https://www.anaconda.com/" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/anaconda/anaconda-original.svg" alt="Anaconda" width="40" height="40"/>
+</a>
+<a href="https://www.kaggle.com/" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kaggle/kaggle-original.svg" alt="Kaggle" width="40" height="40"/>
+</a>
 
+<ul>
+  <li><strong>ML, CV & NLP:</strong> Transfer Learning, Computer Vision, Scene Text Detection & Recognition, NLP</li>
+  <li><strong>Generative AI & LLM Tooling:</strong> Generative AI, LangChain, LangGraph, Vector Databases</li>
+  <li><strong>Data & Optimization:</strong> Seaborn, Optuna, Git LFS, Sublime Text, Miniconda, UV Package Installer</li>
+</ul>
 
+<h3>🚀 Technical Projects</h3>
+
+<ul>
+  <li>
+    <strong>DIPCYT Reimplementation: Domain-Independent Scene Text Localizer</strong> (<em>PyTorch</em>)<br>
+    Reimplemented <em>A Novel Domain Independent Scene Text Localizer</em> (Pattern Recognition 2024) as a modular training and evaluation pipeline with a single CLI. Built from scratch with a partial-convolution YOLOv5-style backbone, C3TR transformer blocks, FPCBAM attention, PANet with Swin Transformer aggregation, and multi-scale DETR-style polygon heads, trained on a 4 GB GPU with mixed precision, automatic VRAM probing, OOM recovery, and Optuna hyperparameter search.
+  </li>
+  <li>
+    <strong>Automatic Number Plate Recognition</strong> (<em>Python, YOLOv8, EasyOCR, SORT</em>)<br>
+    Built a video pipeline using pretrained YOLOv8 for vehicle detection, SORT for frame tracking, a custom-trained YOLOv8 detector for license plates, EasyOCR for text reading, cross-frame plate record linking, and bounding-box video overlays.
+  </li>
+  <li>
+    <strong>Image Art Classifier</strong> (<em>PyTorch</em>)<br>
+    Developed a dual-head multi-task model using ResNet50 and ConvNeXt transfer learning to classify artworks by artist and artistic style (87% accuracy on the Kaggle "Best Artworks of All Time" dataset), including confusion-matrix and misclassification analysis.
+  </li>
+</ul>
 
 <h3>🌐 Socials</h3>
 
@@ -117,10 +168,7 @@ TROPHIES!
   <img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/kaggle.svg" alt="Kaggle" width="40" height="40"/>
 </a>
 
-
-
 <h3>📈 Activity Graph</h3>
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shreyansh4Ai&theme=github-dark&area=true&hide_border=true" height="250" alt="Activity Graph"/>
-</div> 
-...
+</div>
