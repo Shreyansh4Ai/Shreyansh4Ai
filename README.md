@@ -19,6 +19,12 @@
 
 <img src="https://komarev.com/ghpvc/?username=Shreyansh4Ai&color=green" alt="Profile Views"/>
 
+
+<p>
+  <a href="https://shreyansh4ai.github.io" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" />
+  </a>
+</p>
 </div>
 
 ---
