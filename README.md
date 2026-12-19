@@ -23,12 +23,14 @@
 
 ---
 
-## 🧠 About Me
+##  About Me
 
 - 🔭 Passionate about **Artificial Intelligence**, **Machine Learning**, **Deep Learning**, **Computer Vision**, and **Competitive Coding**
 - 👨🏼‍💻 Member of **Programmers Paradise** (Technical Society)
 - 🤖 Founding Member of **Nextronix Robotics Club**
 
+   <b>🎯 Focus Areas:</b>&nbsp; Transfer Learning &nbsp;•&nbsp; Scene Text Detection & Recognition &nbsp;•&nbsp; Natural Language Processing &nbsp;•&nbsp; Generative AI &nbsp;•&nbsp; Vector Databases
+</p>
 ---
 
 ## 🛠️ My Armoury
@@ -184,8 +186,7 @@
 </table>
 
 <p align="center">
-  <b>🎯 Focus Areas:</b>&nbsp; Transfer Learning &nbsp;•&nbsp; Scene Text Detection & Recognition &nbsp;•&nbsp; Natural Language Processing &nbsp;•&nbsp; Generative AI &nbsp;•&nbsp; Vector Databases
-</p>
+  
 
 ---
 
@@ -209,14 +210,7 @@
 
 ---
 
-## 📈 Activity Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shreyansh4Ai&theme=github-dark&area=true&hide_border=true" height="250" alt="Activity Graph"/>
-</div>
-
-<div align="center">
 
 **⭐ Thanks for visiting — feel free to connect!**
 
-</div>
+
